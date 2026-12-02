@@ -1,0 +1,5 @@
+# cache de download (redundante com ranking_long.csv; o script recria)
+dados_nomes/cache/
+*.tmp
+__pycache__/
+.remember/
