@@ -48,3 +48,7 @@ O download é retomável: cada localidade vai para `dados_nomes/cache/`, e uma n
 ## Fonte
 
 Dados: IBGE, Censo Demográfico 2022, via [API de serviços de dados do IBGE](https://servicodados.ibge.gov.br/api/docs/nomes?versao=3).
+
+## Licença
+
+Código sob a licença [MIT](LICENSE). Os dados são do IBGE; cite a fonte ao reutilizá-los.

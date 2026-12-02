@@ -1,0 +1,2 @@
+# CSVs ficam exatamente como o script grava (CRLF, padrão RFC 4180)
+*.csv -text
